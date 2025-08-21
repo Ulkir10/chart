@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0d12;
+    color: #e8eaed;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  
+  .card {
+    background: #111522;
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0,0,0,.4);
+  }
+  
+  h2 {
+    font-size: 18px;
+    text-align: center;
+    color: #aab3d0;
+    margin-bottom: 10px;
+  }
+  
+  canvas {
+    width: 100% !important;
+    height: 300px !important;
+  }
+  
